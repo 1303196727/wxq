@@ -912,6 +912,8 @@ body.locked .ks-btn{cursor:pointer}
     .wrt td{padding:7px 10px;color:#cfc9da;border-bottom:1px solid rgba(255,255,255,.05);white-space:nowrap}
     .wrt tbody tr:nth-child(odd) td{background:rgba(255,255,255,.018)}
     .wrt td:nth-child(3),.wrt td:nth-child(4),.wrt td:nth-child(5),.wrt td:nth-child(6){font-variant-numeric:tabular-nums}
+    .wrapc td,.wrapc th{white-space:normal;line-height:1.7}
+    .wrapc td:nth-child(1){min-width:150px}
     .wr-note{margin-top:10px;font-size:12px;line-height:1.8;color:#9c97ad}
     .hot-note{margin-top:14px;font-size:12.5px;line-height:1.8;color:#9c97ad;border-left:2px solid rgba(216,180,106,.35);padding-left:10px}
     </style>
@@ -1391,7 +1393,7 @@ body.locked .ks-btn{cursor:pointer}
     <div class="sec-head reveal">
       <div class="sec-no">07 / 站位</div>
       <h2>同样的阵容，站位错了<em>少一半战力</em></h2>
-      <div class="sub">主流思路：前排靠角挡切入、主 C 抱团被围、图腾贴着 C 放；S2 建木则要算「谁被吸成法器」。</div>
+      <div class="sub">主流思路：前排靠角挡切入、主 C 抱团被围、图腾贴着 C 放；S2 建木则要算「谁被吸成法器」。下面还有一张每套阵容的前排／后排速查。</div>
     </div>
     <div class="board-wrap">
       <div class="reveal">
@@ -1437,6 +1439,55 @@ body.locked .ks-btn{cursor:pointer}
         </div>
       </div>
     </div>
+      <div class="wr reveal" style="margin-top:18px">
+        <div class="wr-head"><span class="hot-tag">按阵容摆位</span><h4>每套阵容的前排 / 后排速查</h4></div>
+        <div class="wr-scroll">
+        <table class="wrt">
+          <thead><tr><th>阵容</th><th>前排（吃伤害/卡位）</th><th>后排（要吃保护）</th><th>一句话</th></tr></thead>
+          <tbody>
+            <tr><td>三分登场流</td><td>曹操 · 赵云</td><td>吕布 · 小乔 · 周瑜 · 貂蝉</td><td>吕布缩最里，用登场牌围住他</td></tr>
+            <tr><td>日落海整备流</td><td>雅典娜 · 狂铁 · 亚连</td><td>安琪拉 · 米莱狄 · 海诺 · 朵莉亚</td><td>核心别顶前排，安琪拉被切就停摆</td></tr>
+            <tr><td>大河图腾流</td><td>东皇太一 · 张良</td><td>敖隐 · 虞姬（图腾贴敖隐）</td><td>图腾围着敖隐摆，东皇压图腾前方</td></tr>
+            <tr><td>河洛古币流</td><td>程咬金 · 李元芳</td><td>百里玄策（侧翼第二格）</td><td>玄策靠击杀滚等级，别让他正面挨集火</td></tr>
+            <tr><td>逐鹿战术牌流</td><td>坦克 · 机关位</td><td>嬴政（最里侧）</td><td>嬴政纯后排，前两格必须挡住切入</td></tr>
+            <tr><td>香香 · 大河开团射</td><td>开团位（大河低阶）· 图腾</td><td>香香武器位 · 远程位分两侧</td><td>开团位站中央先手，射手压后排两角</td></tr>
+            <tr><td>闹闹 · 河洛花木兰</td><td>盾山 · 程咬金</td><td>花木兰 · 上官婉儿</td><td>只留一张花木兰，围在最里，婉儿优先觉醒</td></tr>
+            <tr><td>嬴律 · 低压无脑吃分</td><td>猪八戒 · 低阶牌铺外圈</td><td>公孙离 · 夺取位</td><td>低阶牌当肉盾，等级全往公孙离身上压</td></tr>
+            <tr><td>香香 / 瑶妹 · 大河开团韩信</td><td>鬼谷子 · 干将（过渡位）</td><td>韩信（侧翼）· 张良 · 虞姬 · 瑶</td><td>韩信放侧翼第二格，正中间会被集火</td></tr>
+            <tr><td>姜导 · 国士无双韩信</td><td>坦克 · 张良</td><td>韩信（侧翼）· 虞姬 · 产币位</td><td>速四找韩信，站位给他留出侧翼缺口</td></tr>
+            <tr><td>班叔 · 雷霆战机</td><td>机关 · 坦克（嬴政前两格）</td><td>嬴政（最里侧）</td><td>机关必须在嬴政正前方，护住第一波切入</td></tr>
+            <tr><td>嬴律 · 雷霆战机</td><td>坦克 · 机关</td><td>嬴政（最里侧）</td><td>战术牌打得越多，嬴政越要往里缩</td></tr>
+            <tr><td>明先生 / 嬴律 · 无限复活花木兰</td><td>程咬金 · 盾山</td><td>花木兰 · 上官婉儿</td><td>只有花木兰是核心，其余当挂件围一圈</td></tr>
+            <tr><td>阿离 · 伞猫无限轰炸</td><td>刘禅（或凯）· 猪八戒</td><td>沈梦溪（伞主）· 明世隐</td><td>伞绑沈梦溪，他站前排等于送伞</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="wr-note">摆位按「谁吃伤害、谁必须活」来分，不是固定死阵：对面有闪现刺客就整体缩角，对面是孙尚香、安琪拉这类范围输出就拉开间距。建木例外——猪八戒、牛魔、梦奇在前，女娲、后羿、妲己在后，低阶棋子留着喂「神性」。</div>
+      </div>
+    <div class="wr reveal" style="margin-top:18px">
+      <div class="wr-head"><span class="hot-tag">专题</span><h4>牺牲流李信：站位怎么拆</h4></div>
+      <div class="hot-grid" style="margin-bottom:14px">
+        <div class="card"><h3>1 · 李信站哪</h3><p>他不是纯远程，别放最后排。放在<b class="hl">前排靠角的第二格</b>：既能先吃到少量伤害攒节奏，又不会被两个方向的火力同时点到。放正中间等于把主 C 交给对面的 AOE。</p></div>
+        <div class="card"><h3>2 · 牺牲位怎么铺</h3><p>要被牺牲掉的低阶棋子<b class="hl">不要和李信挤在一起</b>。分散摆在两翼与后排空位，死得越均匀，等级送得越连续；堆在同一格会被一发范围技能一起带走，等级断档。</p></div>
+        <div class="card"><h3>3 · 谁给李信挡刀</h3><p>坦克与召唤物压在李信外侧一格，形成「人墙」。李信侧后方留一格空位做换位通道，被集火时能一步挪走，不用整队重排。</p></div>
+        <div class="card"><h3>4 · 什么时候换位</h3><p>看到对面核心开始叠层（花木兰起复活、玄策开始收割、雷霆战机嬴政开火），就要提前把李信换到对角，别等他血量见底才动。</p></div>
+      </div>
+      <div class="wr-scroll">
+        <table class="wrt wrapc">
+          <thead><tr><th>对面是什么</th><th>会怎么打你</th><th>站位怎么改</th></tr></thead>
+          <tbody>
+            <tr><td>强射手（香香武器位 · 后羿 · 虞姬）</td><td>从后排直接点名李信前面的保护位，逐个点掉</td><td>李信移到<b>侧翼第一格</b>，前排两角站坦克吸火力；别再让他站在射手直线后方</td></tr>
+            <tr><td>刺客切入（韩信 · 阿离 · 闪现类）</td><td>直线切你后排，落点常在你最里侧那一格</td><td>全队缩角落，李信贴角、外侧塞一格牺牲位当诱饵；把唯一空位留给对手落点</td></tr>
+            <tr><td>范围输出（安琪拉 · 昭君 · AOE 法师）</td><td>一套技能清掉相邻一片</td><td>反着来：<b>拉开间距</b>，牺牲位四角分散，李信单独占一格，别让两个单位吃同一发</td></tr>
+            <tr><td>单核大哥（花木兰 · 玄策）</td><td>集火你的核心，逼你先交技能</td><td>牺牲位前置当诱饵，李信换到对角；用控制位夹住对方核心的切入路线</td></tr>
+            <tr><td>建木（S2 体系）</td><td>低阶养起来后被「神性」吸收，等级滚到高阶，战斗中还可能突破 999</td><td>别拖后期跟它拼单挑；优先抢开团节奏、先打掉它的低阶棋子，让它的吸收没有材料</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="wr-note">这一页是站位判断，不是固定阵型：每次开局看对面 ban 位和前三回合的出牌，再决定李信靠角还是走侧翼。牺牲流对位强弱属于玩家实测经验，官方没有给出胜率口径。</div>
+    </div>
+
+
   </div>
 </section>
 
