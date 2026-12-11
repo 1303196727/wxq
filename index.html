@@ -551,6 +551,41 @@ body.locked .ks-btn{cursor:pointer}
   .hero-in{padding:56px 22px 48px}
   .nav-links{font-size:12px;gap:13px}
 }
+
+  /* S2 轮播 */
+  .caro{margin:8px 0 26px;padding:18px 18px 14px;border:1px solid rgba(216,180,106,.2);border-radius:18px;background:rgba(255,255,255,.03)}
+  .caro-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+  .caro-head h3{font-size:16px;margin:0;color:#efeade;font-weight:600}
+  .caro-src{flex-basis:100%;font-size:12.5px;color:#9c97ad;line-height:1.7}
+  .caro-view{position:relative;overflow:hidden;border-radius:14px}
+  .caro-track{display:flex;transition:transform .55s cubic-bezier(.4,0,.2,1);will-change:transform}
+  .caro-slide{position:relative;flex:0 0 100%;min-height:250px;display:flex;align-items:flex-end;gap:18px;padding:22px;overflow:hidden}
+  .c-lg1{background:radial-gradient(120% 130% at 18% 12%,rgba(120,150,255,.35),rgba(30,20,60,.9) 60%),linear-gradient(120deg,#1b1533,#2a1d44)}
+  .c-lg2{background:radial-gradient(120% 130% at 82% 10%,rgba(214,178,96,.38),rgba(30,20,60,.9) 60%),linear-gradient(120deg,#221831,#33241f)}
+  .c-lg3{background:radial-gradient(120% 130% at 20% 88%,rgba(255,168,90,.3),rgba(28,22,50,.92) 62%),linear-gradient(120deg,#1d1a33,#3a2a2a)}
+  .c-lg4{background:radial-gradient(120% 130% at 78% 82%,rgba(255,110,90,.35),rgba(30,18,40,.92) 62%),linear-gradient(120deg,#241428,#3a1f28)}
+  .c-lg5{background:radial-gradient(120% 130% at 30% 22%,rgba(120,220,200,.3),rgba(24,22,44,.92) 62%),linear-gradient(120deg,#181f33,#1f3340)}
+  .csigglyph{position:absolute;right:14px;bottom:8px;font-size:120px;font-weight:800;line-height:1;color:rgba(216,180,106,.14);letter-spacing:-.04em;pointer-events:none;font-family:var(--serif,serif)}
+  .csbody{position:relative;z-index:2;max-width:560px}
+  .cs-tag{display:inline-block;font-size:11.5px;letter-spacing:.1em;padding:3px 9px;border-radius:999px;border:1px solid rgba(216,180,106,.5);color:#d8b46a;margin-bottom:8px}
+  .csbody h3{font-size:26px;margin:0 0 6px;color:#f4efe4;letter-spacing:.02em}
+  .csbody p{margin:0 0 12px;font-size:13.5px;line-height:1.8;color:#c2bcd2}
+  .cs-btn{cursor:pointer;font:inherit;font-size:13px;padding:9px 16px;border-radius:999px;border:1px solid rgba(216,180,106,.55);background:linear-gradient(180deg,rgba(216,180,106,.2),rgba(216,180,106,.07));color:#f0e3c2;transition:.25s}
+  .cs-btn:hover{background:linear-gradient(180deg,rgba(216,180,106,.36),rgba(216,180,106,.12));transform:translateY(-1px)}
+  .caro-arrow{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:1px solid rgba(216,180,106,.4);background:rgba(10,9,19,.55);color:#e8d9b4;font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center;z-index:3;transition:.2s}
+  .caro-arrow:hover{background:rgba(216,180,106,.22)}
+  .caro-arrow.prev{left:10px}
+  .caro-arrow.next{right:10px}
+  .caro-dots{display:flex;gap:7px;justify-content:center;margin-top:12px}
+  .caro-dot{width:7px;height:7px;border-radius:50%;background:rgba(216,180,106,.3);cursor:pointer;transition:.25s}
+  .caro-dot.on{background:#d8b46a;width:18px;border-radius:999px}
+  @media (max-width:640px){
+    .caro{padding:14px 12px 12px}
+    .caro-slide{min-height:230px;padding:16px}
+    .csbody h3{font-size:21px}
+    .csigglyph{font-size:110px}
+    .caro-arrow{width:30px;height:30px;font-size:16px}
+  }
 </style>
 </head>
 <body>
@@ -618,6 +653,66 @@ body.locked .ks-btn{cursor:pointer}
       <div class="sec-no">S2 / 新赛季</div>
       <h2>S2 正式开服，<em>先把改动看明白</em></h2>
       <div class="sub">官方 12 月 9 日发布《S2 赛季版本更新公告》：12 月 9 日 23:40 停机，12 月 10 日 7:00 开服。S1 的三分流、牺牲流仍能玩，建木另开一条体系。以下按官方公告口径整理。</div>
+    </div>
+
+    <div class="caro reveal" id="s2caro">
+      <div class="caro-head">
+        <span class="hot-tag">S2 轮播</span>
+        <h3>新赛季的新英雄 / 新棋手 → 点进去直接看它该配哪套</h3>
+        <span class="caro-src">官方建木 13 位名单与太乙机制取自 S2 更新公告；每条下面按钮会跳到对应阵容卡片</span>
+      </div>
+      <div class="caro-view">
+        <div class="caro-track" id="caroTrack">
+        <div class="caro-slide c-lg1">
+          <div class="csigglyph">女娲</div>
+          <div class="csbody">
+            <span class="cs-tag">5 阶 · 建木</span>
+            <h3>女娲</h3>
+            <p>法术核心，神力靠效果牌一层层叠上去</p>
+            <button class="cs-btn" data-jump="s2c3">看嬴律·高阶女娲效果流 →</button>
+          </div>
+        </div>
+        <div class="caro-slide c-lg2">
+          <div class="csigglyph">盘古</div>
+          <div class="csbody">
+            <span class="cs-tag">4 阶 · 建木</span>
+            <h3>盘古</h3>
+            <p>神力到 250 / 500 层见形态，999 级触发无上神力</p>
+            <button class="cs-btn" data-jump="s2c1">看白歌·建木低阶合成流 →</button>
+          </div>
+        </div>
+        <div class="caro-slide c-lg3">
+          <div class="csigglyph">后羿</div>
+          <div class="csbody">
+            <span class="cs-tag">2 阶 · 建木</span>
+            <h3>后羿</h3>
+            <p>低阶就能当主 C，合成次数越多开团增益越高</p>
+            <button class="cs-btn" data-jump="s2c1">看后羿怎么养起来 →</button>
+          </div>
+        </div>
+        <div class="caro-slide c-lg4">
+          <div class="csigglyph">哪吒</div>
+          <div class="csbody">
+            <span class="cs-tag">3 阶 · 建木</span>
+            <h3>哪吒</h3>
+            <p>一张效果牌自己升 1 级，配姜子牙能带全队</p>
+            <button class="cs-btn" data-jump="s2c2">看姜导·哪吒灼烧流 →</button>
+          </div>
+        </div>
+        <div class="caro-slide c-lg5">
+          <div class="csigglyph">太乙</div>
+          <div class="csbody">
+            <span class="cs-tag">新棋手 · 太乙</span>
+            <h3>太乙</h3>
+            <p>攒 20 枚扭蛋币开超级扭蛋机，靠扭蛋补牌成型</p>
+            <button class="cs-btn" data-jump="s2c4">看太乙·牺牲流李信 →</button>
+          </div>
+        </div>
+        </div>
+        <button class="caro-arrow prev" id="caroPrev" aria-label="上一条">‹</button>
+        <button class="caro-arrow next" id="caroNext" aria-label="下一条">›</button>
+      </div>
+      <div class="caro-dots" id="caroDots"></div>
     </div>
 
     <div class="grid three">
@@ -896,25 +991,25 @@ body.locked .ks-btn{cursor:pointer}
       <div class="hot-note" style="margin:0 0 12px"><b>S2 建木的底层逻辑一句话：</b>建木英雄「开团」时产出建木牌，牌可以把等级直接打到指定英雄身上；低阶牌便宜、次数稳，所以先拿低阶把核心等级养起来，再用女娲／盘古的「神性」吸收非神性建木英雄，本轮临时拿到它全部等级并把它变成「幻形法器」。官方只公布神力 250 / 500 层两档，网上传的 1500 层没有官方口径，别当成必达目标。</div>
 
       <div class="hot-grid" style="grid-template-columns:repeat(auto-fit,minmax(330px,1fr))">
-        <div class="card"><h3>① 白歌 · 建木低阶合成流（简单）</h3>
+        <div class="card" id="s2c1"><h3>① 白歌 · 建木低阶合成流（简单）</h3>
           <p><b>阵容：</b>梦奇 · 牛魔 · 嫦娥 · 后羿 · 妲己 · 猪八戒，后期转女娲 / 盘古。</p>
           <p><b>怎么玩：</b>梦奇的「开团」能抽一至三阶的建木或转瞬牌，负责找牌；牛魔给已觉醒英雄升级；嫦娥靠多次开团补「叠云」。后羿、妲己的开团增益随合成次数上涨，这俩和猪八戒都能当主 C。</p>
           <p><b>节奏：</b>前 3 回合不要刷高费，能凑三张低阶建木就合；合成次数就是这套的全部收益，见牌就买、别攒钱。</p>
           <p><b>注意：</b>低阶养得差不多了再上女娲 / 盘古吸收，主力没养起来就吸收等于白送一张牌。</p></div>
 
-        <div class="card"><h3>② 姜导 · 建木哪吒灼烧流（简单）</h3>
+        <div class="card" id="s2c2"><h3>② 姜导 · 建木哪吒灼烧流（简单）</h3>
           <p><b>阵容：</b>梦奇找牌，哪吒主 C，杨戬补「叠云」，太乙真人牺牲后给带「转瞬」的「灵火之力」，女娲做神力增伤。</p>
           <p><b>怎么玩：</b>牌全部往哪吒和女娲身上打：哪吒吃一张效果牌自己等级 +1，对女娲打牌则叠「女娲神力」。姜子牙是扩散枢纽——主动打效果牌时，目标英雄加随机两名已觉醒英雄各升 1 级。</p>
           <p><b>节奏：</b>前期靠梦奇的开团牌把效果牌产量拉起来，中期一张牌同时喂 3 个人，等级越滚越快；灼烧类伤害吃等级，所以别为了凑羁绊把牌分散。</p>
           <p><b>注意：</b>这套怕「牌打空」——手上没效果牌就完全停摆，留 1～2 张备用再开打。</p></div>
 
-        <div class="card"><h3>③ 嬴律 · 建木高阶效果牌流（普通）</h3>
+        <div class="card" id="s2c3"><h3>③ 嬴律 · 建木高阶效果牌流（普通）</h3>
           <p><b>阵容：</b>以女娲为核心的高阶效果牌体系，梦奇铺垫找牌，姜子牙负责把单点养成扩到全队。</p>
           <p><b>怎么玩：</b>前期照低阶合成流的思路先养等级，中期开始把资源换成高阶牌；女娲持续吃效果牌叠神力，后期靠「效果牌 + 高等级」的双重上限收菜。</p>
           <p><b>节奏：</b>官方标「普通」难度，难在取舍：什么时候停止滚低阶、什么时候把牌位让给高阶，早了打不过人、晚了被人抢先摊平。</p>
           <p><b>注意：</b>没有公开胜率，别把它当稳赢阵容；对手有建木时优先抢建木牌，牌被卡死这套就废。</p></div>
 
-        <div class="card"><h3>④ 太乙 · 牺牲流李信（官方棋手推荐）</h3>
+        <div class="card" id="s2c4"><h3>④ 太乙 · 牺牲流李信（官方棋手推荐）</h3>
           <p><b>阵容：</b>官网给太乙的推荐阵容就是「太乙牺牲流李信」，靠扭蛋奖励快速集齐体系牌，再继续用扭蛋奖励抬战力。</p>
           <p><b>怎么玩：</b>太乙每次用技能投 1 枚扭蛋币，投币有概率触发多重投币；初始每回合 2 次投币，每次拍卖后 +1；攒够 20 币开「超级扭蛋机」拿秘技牌。</p>
           <p><b>节奏：</b>前期靠扭蛋补牌成型，中期李信吃牺牲位等级当核心，站位照「站位」板块那张「牺牲流李信」专题摆，别让李信站正中间。</p>
@@ -2216,6 +2311,50 @@ window.addEventListener('scroll',()=>{
   const y = Math.min(window.scrollY, 700);
   if(heroBg) heroBg.style.transform = 'scale(1.04) translateY(' + (y*0.06) + 'px)';
 },{passive:true});
+
+/* ---------- S2 英雄轮播 ---------- */
+(function(){
+  const track = document.getElementById('caroTrack');
+  if(!track) return;
+  const slides = [...track.children];
+  const dotsBox = document.getElementById('caroDots');
+  let cur = 0, timer = null;
+  slides.forEach((s,i)=>{
+    const d = document.createElement('span');
+    d.className = 'caro-dot' + (i===0?' on':'');
+    d.addEventListener('click', ()=>{ go(i); rest(); });
+    dotsBox.appendChild(d);
+  });
+  const dots = [...dotsBox.children];
+  function go(i){
+    cur = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(' + (-cur*100) + '%)';
+    dots.forEach((d,k)=>d.classList.toggle('on', k===cur));
+  }
+  function rest(){ clearInterval(timer); timer = setInterval(()=>go(cur+1), 6000); }
+  document.getElementById('caroPrev').addEventListener('click', ()=>{ go(cur-1); rest(); });
+  document.getElementById('caroNext').addEventListener('click', ()=>{ go(cur+1); rest(); });
+  let sx=null;
+  track.addEventListener('touchstart', e=>{ sx = e.touches[0].clientX; }, {passive:true});
+  track.addEventListener('touchend', e=>{
+    if(sx===null) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    if(Math.abs(dx) > 40){ go(cur + (dx<0?1:-1)); rest(); }
+    sx = null;
+  }, {passive:true});
+  document.querySelectorAll('.cs-btn[data-jump]').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      const t = document.getElementById(b.dataset.jump);
+      if(!t) return;
+      t.scrollIntoView({behavior:'smooth', block:'center'});
+      t.style.transition = 'box-shadow .35s';
+      t.style.boxShadow = '0 0 0 2px rgba(216,180,106,.6)';
+      setTimeout(()=>{ t.style.boxShadow=''; }, 1800);
+    });
+  });
+  rest();
+  document.addEventListener('visibilitychange', ()=>{ clearInterval(timer); if(!document.hidden) rest(); });
+})();
 </script>
 </body>
 </html>
